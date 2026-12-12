@@ -10,7 +10,7 @@ Filthy human form (loud, Form 7-B compliant. The non-existant board wasn't *actu
 
 | Home | Role |
 | ------ | ------ |
-| **This repo** | Source isolation, local/CLI use, optional own deploy |
+| **[This repo](https://github.com/oddestly/roll-call)** | Source isolation, local/CLI use, optional own deploy |
 | **[ohnoai.xyz/tools/roll-call/](https://ohnoai.xyz/tools/roll-call/)** | Live free host (canonical public URL) |
 | **[ohnoai.dev](https://ohnoai.dev)** | Sister site (hire-me surface) |
 
